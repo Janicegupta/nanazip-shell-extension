@@ -1,0 +1,3 @@
+# Nanazip Shell Extension
+
+WIP.
